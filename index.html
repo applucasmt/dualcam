@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>DualCam</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>DualCam</h1>
+      <span id="status">Pronto</span>
+    </header>
+
+    <main>
+      <!-- Preview vertical (9:16) -->
+      <div class="preview-wrap portrait">
+        <video id="videoPortrait" autoplay playsinline muted></video>
+        <div class="label">Vertical (9:16)</div>
+      </div>
+
+      <!-- Preview horizontal (16:9) -->
+      <div class="preview-wrap landscape">
+        <video id="videoLandscape" autoplay playsinline muted></video>
+        <div class="label">Horizontal (16:9)</div>
+      </div>
+    </main>
+
+    <footer>
+      <button id="btnStart" class="btn primary">▶ Iniciar Câmeras</button>
+      <button id="btnRecord" class="btn record" disabled>● Gravar</button>
+      <button id="btnSwitch" class="btn" disabled>🔄 Trocar Câmera</button>
+      <span id="timer">00:00</span>
+    </footer>
+
+    <div id="gallery"></div>
+    <div id="toast"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
